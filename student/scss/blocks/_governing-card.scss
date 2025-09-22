@@ -1,0 +1,104 @@
+.governing-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+margin-bottom: 0;
+  &__picture {
+    height: 580px;
+    position: relative;
+    margin: 0 0 15px;
+    @include vp-1023{
+      height: 340px;
+    }
+    @media(max-width:767px){
+      height: 480px;
+        }
+        @media(max-width:534px){
+          height: 640px;
+         
+            }
+           
+    @media(max-width:376px){
+      height: 240px;
+    }
+    img {
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  &__icon {
+    background: $color-blue-charcoa;
+    border-radius: 50%;
+    position: absolute;
+    height: 64px;
+    width: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    bottom: 20px;
+    right: 20px;
+    color: $color-white;
+    svg {
+      width: 18px;
+      height: 18px;
+      @include vp-767{
+        height: 15px;
+        width: 15px;
+      }
+    }
+    @include vp-1023{
+      height: 48px;
+    width: 48px;
+    }
+    @include vp-767{
+      height: 40px;
+      width: 40px;
+      bottom: 10px;
+      right: 10px;
+    }
+
+  }
+
+  &__name {
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0.02em;
+    font-weight: 300;
+    margin: 0;
+    text-transform: uppercase;
+    @include vp-1023{
+      font-size: 16px;
+      line-height: 20px;
+      margin: 0 0 4px;
+    }
+  }
+
+  &__position {
+    font-size: 14px;
+    line-height: 20px;
+    margin: 0;
+    @include vp-1023{
+      font-size: 12px;
+    line-height: 16px;
+    }
+  }
+
+  &__link {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
+}
+.governing-card:hover{
+  .governing-card__icon{
+background-color: white;
+  }
+  .governing-card__icon{
+    color: black;
+    z-index: 6;
+  }
+}
